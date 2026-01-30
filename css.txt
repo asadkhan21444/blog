@@ -1,0 +1,295 @@
+/* stylelint-disable selector-list-comma-newline-after */
+
+.blog-header {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.blog-header-logo {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif/*rtl:Amiri, Georgia, "Times New Roman", serif*/;
+  font-size: 2.25rem;
+}
+
+.blog-header-logo:hover {
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Playfair Display", Georgia, "Times New Roman", serif/*rtl:Amiri, Georgia, "Times New Roman", serif*/;
+}
+
+.display-4 {
+  font-size: 2.5rem;
+}
+@media (min-width: 768px) {
+  .display-4 {
+    font-size: 3rem;
+  }
+}
+
+.flex-auto {
+  flex: 0 0 auto;
+}
+
+.h-250 { height: 250px; }
+@media (min-width: 768px) {
+  .h-md-250 { height: 250px; }
+}
+
+/* Pagination */
+.blog-pagination {
+  margin-bottom: 4rem;
+}
+
+/*
+ * Blog posts
+ */
+.blog-post {
+  margin-bottom: 4rem;
+}
+.blog-post-title {
+  font-size: 2.5rem;
+}
+.blog-post-meta {
+  margin-bottom: 1.25rem;
+  color: #727272;
+}
+
+/*
+ * Footer
+ */
+.blog-footer {
+  padding: 2.5rem 0;
+  color: #727272;
+  text-align: center;
+  background-color: #f9f9f9;
+  border-top: .05rem solid #e5e5e5;
+}
+.blog-footer p:last-child {
+  margin-bottom: 0;
+}
+
+
+
+
+
+/* da bara xor de */
+
+
+
+
+
+
+
+
+
+/* ============================= */
+/* ================= COMPACT MODERN FOOTER ================= */
+/* ================= COMPACT MODERN FOOTER ================= */
+/* ================= COMPACT MODERN FOOTER ================= */
+/* ================= COMPACT MODERN FOOTER ================= */
+/* ================= COMPACT MODERN FOOTER ================= */
+/* ================= COMPACT MODERN FOOTER ================= */
+/* ================= COMPACT MODERN FOOTER ================= */
+/* ================= COMPACT MODERN FOOTER ================= */
+/* ================= COMPACT MODERN FOOTER ================= */
+/* ===================== PROFESSIONAL MODERN FOOTER ===================== */
+:root {
+    --footer-bg: #0a0b1f;        /* Dark midnight blue */
+    --glass-bg: rgba(255, 255, 255, 0.05);
+    --border-color: rgba(255, 255, 255, 0.12);
+    --text-main: #e0e0e0;
+    --text-dim: #a0a0a0;
+    --accent-color: #7c3aed;     /* violet */
+    --accent-glow: rgba(124, 58, 237, 0.35);
+    --status-green: #22c55e;
+}
+
+/* ================= Footer Wrapper ================= */
+.apex-footer {
+    background-color: var(--footer-bg);
+    color: var(--text-main);
+    font-family: 'Playfair Display', serif;
+    padding: 60px 0 30px;
+    position: relative;
+}
+
+/* ================= Glass Container ================= */
+.apex-shell {
+    background: var(--glass-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+    padding: 30px 35px;
+    backdrop-filter: blur(12px);
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease-in-out;
+}
+
+.apex-shell:hover {
+    box-shadow: 0 20px 35px rgba(124, 58, 237, 0.2);
+}
+
+/* ================= Animated Gradient Border ================= */
+.apex-shell::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 20px;
+    padding: 1px;
+    background: linear-gradient(120deg, transparent, var(--accent-color), transparent);
+    -webkit-mask:
+        linear-gradient(#000 0 0) content-box,
+        linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    animation: borderMove 6s linear infinite;
+}
+@keyframes borderMove {
+    0% { background-position: 0%; }
+    100% { background-position: 200%; }
+}
+
+/* ================= Brand ================= */
+.apex-brand {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+}
+
+.apex-brand h6 {
+    margin: 0;
+    font-weight: 900;
+    letter-spacing: 1px;
+    color: var(--text-main);
+}
+
+.apex-brand span {
+    color: var(--accent-color);
+    text-shadow: 0 0 10px var(--accent-glow);
+}
+
+.brand-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--accent-color);
+    box-shadow: 0 0 14px var(--accent-glow);
+}
+
+.apex-sub {
+    font-size: 11px;
+    color: var(--text-dim);
+    margin-top: 4px;
+}
+
+/* ================= Navigation ================= */
+.apex-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.apex-nav a {
+    margin: 0 16px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--text-dim);
+    text-decoration: none;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+.apex-nav a::after {
+    content: "";
+    position: absolute;
+    bottom: -5px;
+    left: 50%;
+    width: 0;
+    height: 2px;
+    background-color: var(--accent-color);
+    transition: width 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.apex-nav a:hover {
+    color: var(--text-main);
+}
+
+.apex-nav a:hover::after {
+    width: 100%;
+}
+
+/* ================= Status ================= */
+.apex-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    color: var(--text-dim);
+}
+
+.live-dot {
+    width: 6px;
+    height: 6px;
+    background: var(--status-green);
+    border-radius: 50%;
+    box-shadow: 0 0 8px var(--status-green);
+}
+
+/* ================= Divider ================= */
+.apex-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border-color), transparent);
+    margin: 20px 0;
+}
+
+/* ================= Bottom ================= */
+.apex-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.apex-bottom p {
+    font-size: 11px;
+    color: var(--text-dim);
+    margin: 5px 0;
+}
+
+/* ================= Social Icons ================= */
+.apex-social a {
+    margin-left: 15px;
+    font-size: 18px;
+    color: var(--text-dim);
+    transition: all 0.3s ease;
+}
+
+.apex-social a:hover {
+    color: var(--accent-color);
+    text-shadow: 0 0 10px var(--accent-glow);
+    transform: translateY(-2px);
+}
+
+/* ================= Responsive ================= */
+@media (max-width: 992px) {
+    .apex-top {
+        flex-direction: column;
+        text-align: center;
+    }
+    .apex-status {
+        margin-top: 10px;
+    }
+    .apex-social {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .apex-nav a {
+        margin: 6px;
+        display: inline-block;
+    }
+}
